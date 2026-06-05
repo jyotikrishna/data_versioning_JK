@@ -8,3 +8,13 @@
 8. git add - commit- push
 9. dvc commit and then dvc push
 10. git add commit push
+
+Lets make changes in my_code.py file to append a new row in the data and check dvc status
+1. change the data in my_code. 
+2. python -m dvc commit and python -m dvc push
+3. git add commit push
+
+
+To know the status and sha ID: git log --oneline
+In order to roll back to previous version : git checkout <hash> ; git checkout main
+python -m dvc pull
