@@ -2,7 +2,7 @@ import pandas as pd
 import os
 
 #Create a sample dataframe with coloumn names
-data = {'Name' : ['Alice', 'Bob', 'Charlie'], 'Age' : [25,30,35], 'City' :['New York', 'Los Angeles', 'Chicago']}
+data = {'Name' : ['Alice', 'Bob', 'Charlie', 'Eve'], 'Age' : [25,30,35, 18], 'City' :['New York', 'Los Angeles', 'Chicago', 'Delhi']}
 
 #Create a dataframe
 df = pd.DataFrame(data)
