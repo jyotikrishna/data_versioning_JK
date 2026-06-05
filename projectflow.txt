@@ -1,0 +1,2 @@
+1. Create a file called my_code.py
+2. Do a git add-commit-push

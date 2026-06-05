@@ -1,0 +1,6 @@
+DVC helps in data versioning.
+Git has storage issue.
+Git analyse line by line and see if there are changes and make a new version. In data file we can have millions of rows, so git can have issues for such big files. 
+There are other tools called Mlflow, cubeflow etc. 
+Git will take care of the code txt and .ignore file and give data to dvc.
+We cannot use DVC without Git(code versioning). 
